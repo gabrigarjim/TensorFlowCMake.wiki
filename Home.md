@@ -69,7 +69,20 @@ This step builds Protobuf and Eigen as well. Although you can point to your own 
 
 and copy the downloads folder to your /usr/local/include/google/tensorflow/tensorflow/contrib/makefile folder.
 
-  
+## Building with CMake
+
+You can build now TensorFlow with CMake in anyway you want, just be sure to include directories to all libraries needed in your code. Some relevant paths are 
+
+* TENSORFLOW_PATH (/usr/local/include/google/tensorflow)
+* TENSORFLOW_PATH/tensorflow/contrib/makefile/downloads/absl
+* EIGEN_PATH
+* PROTOBUF_PATH
+
+for headers, and 
+
+* /usr/local/lib (or your custom path)
+
+as the path used by your compiler to link the binary with the .so libraries you have built with Bazel. Link your target with the two shared libraries, an avoid problems with unrecognized symbols by setting the standard 11 for C++ .
 
 
 
