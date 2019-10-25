@@ -29,12 +29,12 @@ Configure the building by executing the script:
 
 The script will ask you for several options, like python paths and GPU buildings with CUDA. Be sure to set all this options according to your requirements, and check that all paths are set properly. If you are unsure about the y/N questions, the default configuration works well (all /N). 
 
-Then run the following commands from the root of the TensorFlow repository to build the shared libraries:
+Then run the following commands from the root of the TensorFlow repository to build the shared libraries: (Warning: this may take several hours to finish)
 
 `bazel build tensorflow:libtensorflow_cc.so` \
 `bazel build tensorflow:libtensorflow_framework.so` 
 
-Warning: this may take several hours to finish.
+
 
 Now copy them to your library directory:\
 `sudo cp bazel-bin/tensorflow/libtensorflow_cc.so /usr/local/lib`\
