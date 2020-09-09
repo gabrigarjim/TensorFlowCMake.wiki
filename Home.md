@@ -1,9 +1,5 @@
 #  Stand-Alone Tensorflow C++ building with CMake
 
-Instructions for building a Tensorflow project outside its repository using CMake, taken  from several sources on the net:
-* https://github.com/cjweeks/tensorflow-cmake
-* https://itnext.io/how-to-use-your-c-muscle-using-tensorflow-2-0-and-xcode-without-using-bazel-builds-9dc82d5e7f80
-* https://medium.com/@TomPJacobs/c-tensorflow-a-journey-bdecbbdd0f65
 
 ## Prerequisites
 To build Tensorflow you will need the following items:
